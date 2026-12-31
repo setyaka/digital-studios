@@ -22,6 +22,7 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
 - **Toleransi Relevansi:** Diperbolehkan **maksimal 6–10 file dalam satu commit** HANYA jika seluruh file tersebut saling berkaitan erat dalam satu fitur atau perbaikan yang sama.
 - **Batas Keras (Hard Limit):** **DILARANG** melakukan commit **> 10 file** sekaligus; wajib dipecah menjadi beberapa commit kecil berdasarkan domain atau urutan logis.
 - **Verifikasi Wajib:** Selalu cek `git status` dan `git diff --stat` sebelum commit agar tidak ada file di luar *scope* yang ikut terbawa.
+- **Tanpa Attribution Line:** Jangan pernah menambahkan baris attribution (seperti `Co-Authored-By: Claude Code <noreply@anthropic.com>`) pada pesan commit git.
 - **Tanpa Instruksi:** Jangan melakukan commit otomatis tanpa instruksi eksplisit dari pengguna.
 
 ## Technology Stack

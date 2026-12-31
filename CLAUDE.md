@@ -1,4 +1,4 @@
-# Claude Code All-in-One Digital Studio -- Studio Agent Architecture
+# Yandika Digital Studio -- Studio Agent Architecture
 
 Digital studio development managed through 49 coordinated Claude Code subagents, expanded to cover 6 core pillars:
 1. **Web & Mobile App Development** (frontend, backend, UI/UX, responsive layout, API integration)

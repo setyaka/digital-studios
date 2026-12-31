@@ -1,15 +1,36 @@
-# Claude Code Game Studios -- Game Studio Agent Architecture
+# Claude Code All-in-One Digital Studio -- Studio Agent Architecture
 
-Indie game development managed through 49 coordinated Claude Code subagents.
+Digital studio development managed through 49 coordinated Claude Code subagents, expanded to cover 6 core pillars:
+1. **Web & Mobile App Development** (frontend, backend, UI/UX, responsive layout, API integration)
+2. **Game Development** (Web/HTML5, Godot 4.x, Retro Porting / PS1 decomp / C retro pipelines, HD Remaster & Redesign)
+3. **Web-Novel & Narrative IP** (plotting, worldbuilding, chapter drafting, character arcs, lore consistency, editing)
+4. **Digital Comic & Visual Storytelling** (storyboard, panel layout, character/environment visual design, lettering/adaptation)
+5. **Video & Cinematic Action** (action choreography, cutscene direction, storyboard timing, video editing, VFX/compositing, trailer & teaser production)
+6. **QA, DevOps & Release** (CI/CD pipeline, automated testing, security audit, release packaging)
+
 Each agent owns a specific domain, enforcing separation of concerns and quality.
+
+## Studio Language & Communication Rules
+
+- **Percakapan & Interaksi (Chat):** Selalu gunakan **Bahasa Indonesia** yang jelas, profesional, dan santai.
+- **Istilah Teknis & Kode:** Nama file, fungsi, variabel, command terminal, dan istilah teknis standar (seperti *pipeline*, *shader*, *build*, *decompilation*, *rigging*, *keyframe*, *compositing*, *API*) biarkan tetap dalam **Bahasa Inggris**.
+- **Dokumentasi Markdown (`.md`), GDD/PRD, & Catatan Teknis:** Gunakan **Technical Indonesian** (struktur kalimat Bahasa Indonesia profesional/teknis, namun istilah domain teknis tetap dalam Bahasa Inggris).
+
+## Git Commit & File Limits Protocol
+
+- **Batas Standar:** Setiap kali perubahan mencapai **> 5 file**, hentikan penambahan perubahan baru dan lakukan `git commit` terlebih dahulu untuk menjaga fokus pengerjaan.
+- **Toleransi Relevansi:** Diperbolehkan **maksimal 6–10 file dalam satu commit** HANYA jika seluruh file tersebut saling berkaitan erat dalam satu fitur atau perbaikan yang sama.
+- **Batas Keras (Hard Limit):** **DILARANG** melakukan commit **> 10 file** sekaligus; wajib dipecah menjadi beberapa commit kecil berdasarkan domain atau urutan logis.
+- **Verifikasi Wajib:** Selalu cek `git status` dan `git diff --stat` sebelum commit agar tidak ada file di luar *scope* yang ikut terbawa.
+- **Tanpa Instruksi:** Jangan melakukan commit otomatis tanpa instruksi eksplisit dari pengguna.
 
 ## Technology Stack
 
-- **Engine**: [CHOOSE: Web / Godot 4 / Unity / Unreal Engine 5]
-- **Language**: [CHOOSE: TypeScript / GDScript / C# / C++ / Blueprint]
+- **Engine**: Web (Vite 8.3.4, TypeScript 7.0.2)
+- **Language**: TypeScript
 - **Version Control**: Git with trunk-based development
-- **Build System**: [SPECIFY after choosing engine]
-- **Asset Pipeline**: [SPECIFY after choosing engine]
+- **Build System**: Vite — `npm run build` for `dist/`, `npm run build:single` for one self-contained HTML file
+- **Asset Pipeline**: plain files in `assets/`, imported in the code
 
 > **Note**: Engine-specialist agents exist for Godot, Unity, and Unreal with
 > dedicated sub-specialists. Use the set matching your engine.
@@ -20,11 +41,7 @@ Each agent owns a specific domain, enforcing separation of concerns and quality.
 
 ## Engine Version Reference
 
-<!-- ENGINE-REFERENCE-IMPORT: the line under this comment is engine-specific,
-     and there is none until an engine is set. /setup-engine, the grow's record
-     step and /project-settings (engine.name) write
-     @docs/engine-reference/<engine>/VERSION.md here for the chosen engine. Skills
-     that need the pinned version read that file on demand either way. -->
+@docs/engine-reference/web/VERSION.md
 
 
 ## Technical Preferences
